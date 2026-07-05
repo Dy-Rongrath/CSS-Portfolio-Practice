@@ -189,6 +189,9 @@ h2 {
 }
 
 .skills-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   background-color: #eef3f8;
   margin: 10px;
   padding: 12px;
@@ -203,6 +206,13 @@ h2 {
 
 .skills-list li:first-child {
   border: 2px solid #1d3557;
+}
+
+.skill-icon {
+  color: #1d3557;
+  font-size: 22px;
+  line-height: 1;
+  flex: 0 0 auto;
 }
 
 /* Education table */
